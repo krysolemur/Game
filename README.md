@@ -1,2 +1,2 @@
 # Game
-by fixk1ng and krysak
+by fixik1ng and krysak
