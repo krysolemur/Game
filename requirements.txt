@@ -1,0 +1,6 @@
+godot-bindings>=0.1.0
+godot-cli>=1.2.0
+pytest>=8.0.0
+black>=24.0.0
+flake8>=7.0.0
+numpy>=1.26.0
